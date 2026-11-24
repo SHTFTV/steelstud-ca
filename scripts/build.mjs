@@ -157,3 +157,10 @@ await fieldFs.writeFile(fieldConfigPath,JSON.stringify(ramboOct27Config,null,2)+
 const {publishFieldNotes}=await import('./field-notes.mjs');
 await publishFieldNotes({root,dist,page,emit});
 installRamboCards(dist);
+
+await cp(join(root,"blog/steel-stud-gauges-which-to-use"),join(dist,"blog/steel-stud-gauges-which-to-use"),{recursive:true});
+await fieldFs.writeFile(fieldHome,(await fieldFs.readFile(fieldHome,"utf8")).replace("</body>",()=>"<section aria-label=\"Latest article\" style=\"max-width:1050px;margin:24px auto;padding:20px 5%;font-family:system-ui\"><a href=\"/blog/steel-stud-gauges-which-to-use\"><img src=\"https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/steel-stud-gauges-which-to-use.png\" alt=\"Bundles of colour-coded light-gauge steel studs and track stacked on a commercial job site\" loading=\"lazy\" style=\"width:min(100%,400px);height:auto;border-radius:8px\"><h2>Steel Stud Gauges: Which to Use for Which Walls</h2></a><p>Gauge numbers on steel studs are shorthand, not a spec. Here&#39;s how mils, wall height, finish and deflection limits decide which stud goes in which wall on a tenant improvement.</p></section>"+"</body>"));
+await fieldFs.writeFile(fieldMap,(await fieldFs.readFile(fieldMap,"utf8")).replace("</urlset>",()=>"<url><loc>https://www.steelstud.ca/blog/steel-stud-gauges-which-to-use</loc><lastmod>2026-11-24</lastmod></url>"+"</urlset>"));
+const dailyConfig=JSON.parse(await fieldFs.readFile(fieldConfigPath,"utf8"));
+dailyConfig.rewrites=[{"source":"/blog/steel-stud-gauges-which-to-use","destination":"/blog/steel-stud-gauges-which-to-use/index.html"},...(dailyConfig.rewrites||[])];
+await fieldFs.writeFile(fieldConfigPath,JSON.stringify(dailyConfig,null,2)+"\n");
