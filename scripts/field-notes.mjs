@@ -3,6 +3,7 @@ import {join} from 'node:path';
 
 // Publication dates are editorial records, never the build timestamp.
 const notes=[
+ {"slug":"steel-studs-vs-wood-commercial-interiors","date":"2026-11-27","label":"November 27, 2026","title":"Steel Studs vs Wood for Commercial Interiors","description":"Why most BC commercial build-outs use steel studs, when wood is allowed, and how construction type and fire separations drive the choice.","image":"https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/steel-studs-vs-wood-commercial-interiors.png","alt":"Illustration of galvanized steel stud partitions and a partly boarded wall in an office tenant improvement","editorialIllustration":true},
  {"slug": "plan-retail-build-out-schedule", "date": "2026-11-26", "label": "November 26, 2026", "title": "How to Plan a Retail Build-Out Schedule", "description": "Plan a Lower Mainland retail build-out backward from opening day: approvals, long-lead items, framing, inspections and fixturing.", "image": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/plan-retail-build-out-schedule.png", "alt": "Retail unit under construction with steel stud partitions and bulkhead framing in place, storefront glazing visible at the front", "editorialIllustration": true},
  {slug:'vestibule-opening-review-rambo-burnaby',date:'2026-11-02',label:'November 2, 2026',title:'Vestibule openings: review the frame before boarding',description:'Two credited Rambo archive views from Burnaby General Hospital organise the review of an opening, its overhead frame and the next trade’s scope.',image:'vestibule-openings/share.jpg',alt:'SteelStud.ca vestibule opening field note, with Rambo project photography'},
  {slug:'commercial-demising-walls-ceiling-interfaces',date:'2026-10-27',label:'October 27, 2026',title:'Demising walls and ceilings: read the interfaces before close-in',description:'Credited Rambo project photographs support a review of wall lines, ceiling edges and installation handoffs.',image:'commercial-demising-walls-ceiling-interfaces-share.jpg',alt:'Demising-wall and ceiling-interface field note'},
@@ -24,9 +25,11 @@ export async function publishFieldNotes({root,dist,page,emit}){
  const dates=new Map([...historical.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
  const sm=join(dist,'sitemap.xml');let xml=await readFile(sm,'utf8');
  xml=xml.replace(/<url><loc>([^<]+)<\/loc><lastmod>[^<]+<\/lastmod>/g,(tag,url)=>dates.has(url)?`<url><loc>${url}</loc><lastmod>${dates.get(url)}</lastmod>`:tag);
- xml=xml.replace('<loc>https://www.steelstud.ca/</loc><lastmod>'+dates.get('https://www.steelstud.ca/')+'</lastmod>',`<loc>https://www.steelstud.ca/</loc><lastmod>${notes[0].date}</lastmod>`).replace('</urlset>',`<url><loc>https://www.steelstud.ca/blog/${notes[0].slug}</loc><lastmod>${notes[0].date}</lastmod></url><url><loc>https://www.steelstud.ca/blog</loc><lastmod>${notes[0].date}</lastmod></url></urlset>`);
+ xml=xml.replace('<loc>https://www.steelstud.ca/</loc><lastmod>'+dates.get('https://www.steelstud.ca/')+'</lastmod>',`<loc>https://www.steelstud.ca/</loc><lastmod>${notes[0].date}</lastmod>`);
+ for(const note of notes){const url='https://www.steelstud.ca/blog/'+note.slug;if(!xml.includes('<loc>'+url+'</loc>'))xml=xml.replace('</urlset>',`<url><loc>${url}</loc><lastmod>${note.date}</lastmod></url></urlset>`)}
+ xml=xml.replace('</urlset>',`<url><loc>https://www.steelstud.ca/blog</loc><lastmod>${notes[0].date}</lastmod></url></urlset>`);
  await writeFile(sm,xml);
  const configPath=join(root,'vercel.json'),config=JSON.parse(await readFile(configPath,'utf8'));
- config.rewrites=[{source:'/blog/'+notes[0].slug,destination:'/blog/'+notes[0].slug+'/index.html'},...(config.rewrites||[])];
+ config.rewrites=[...notes.map(note=>({source:'/blog/'+note.slug,destination:'/blog/'+note.slug+'/index.html'})),...(config.rewrites||[]).filter(route=>!notes.some(note=>route.source==='/blog/'+note.slug))];
  await writeFile(configPath,JSON.stringify(config,null,2)+'\n');
 }

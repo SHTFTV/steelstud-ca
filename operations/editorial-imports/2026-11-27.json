@@ -1,0 +1,68 @@
+{
+  "site": "steelstud.ca",
+  "source": "Supabase public.posts",
+  "sourceProject": "ppdnkogmsfwhhknayolb",
+  "posts": [
+    {
+      "site": "steelstud.ca",
+      "title": "Steel Studs vs Wood for Commercial Interiors",
+      "slug": "steel-studs-vs-wood-commercial-interiors",
+      "excerpt": "In most office and retail tenant improvements the framing decision is made by the building, not by preference. Here's how construction type, code limits and practical factors steer GCs and tenants toward steel or wood.",
+      "body_md": "For most commercial interiors in the Lower Mainland, steel studs are the default because the building itself usually decides: many office towers, retail centres and mixed-use podiums are required to be of noncombustible construction, and the BC Building Code limits where combustible materials such as wood framing can go in those buildings. Steel is noncombustible, stays straight, and is what landlords' design criteria commonly specify. Wood can still be used in some commercial interiors, particularly in buildings permitted to be of combustible construction and in certain partitions the code allows, but it's the exception you confirm with your designer rather than the starting assumption.\n\n## Start with the building, not the stud\n\nBefore anyone compares price or speed, find out what construction type the base building is. The [BC Building Code's noncombustible-construction provisions](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/construction-industry/building-codes-and-standards/revisions-and-mo/bcbc2024-rev1-web-2024-07-04.pdf) start from noncombustible materials, subject to stated exceptions. Confirm the code edition and amendments applicable to the permit. The City of Vancouver administers its own [Vancouver Building By-law](https://vancouver.ca/your-government/vancouver-building-bylaw.aspx), so a provincial summary alone does not resolve a Vancouver project.\n\nThat \"unless otherwise permitted\" matters. The [Canadian Wood Council's guidance on wood in noncombustible buildings](https://cwc.ca/articles/wood-in-non-combustible-buildings/) explains that the national model code, on which BC's is based, does allow wood framing in some interior partitions, with conditions. Depending on the case, those conditions can include the partition not being in a care, treatment or detention occupancy, not being a required fire separation, not enclosing exits or vertical service spaces, limits on fire compartment size, or the building being sprinklered.\n\nIn other words, wood partitions in a noncombustible building aren't automatically prohibited, but they come with code analysis attached. On a typical tenant improvement, the designer has to justify them, the landlord has to accept them and the inspector has to agree. Steel addresses the framing material's combustibility, but it still needs the specified assembly, load capacity, connections and applicable approvals.\n\n## Where wood still shows up\n\n- **Buildings permitted to be combustible.** Smaller commercial buildings, older strip retail and many low-rise mixed-use buildings may be of combustible construction, where wood framing is ordinary.\n- **Millwork and blocking.** Cabinetry, feature walls and some backing are often wood, under separate code allowances for combustible elements.\n- **Small, simple fit-outs** in buildings where the landlord's criteria and the code analysis both allow it.\n\nIf a quote assumes wood in a building you haven't confirmed, ask why.\n\n## How steel and wood compare in practice\n\n| Factor | Light-gauge steel studs | Wood studs |\n|---|---|---|\n| Combustibility | Noncombustible | Combustible; permitted only where the code allows |\n| Moisture-related movement | Does not shrink or swell with changes in moisture content; damage, corrosion and installation still matter | Can bow or shrink as it dries |\n| Handling | Many interior profiles are light and convenient to handle; check actual member size and delivery access | Handling depends on member size, length and moisture content |\n| Fire-rated assemblies | Widely tested with gypsum board for demising walls and corridors | Rated assemblies exist, but use is limited in noncombustible buildings |\n| Hanging loads | Use the specified backing, fasteners and attachment details | Locate framing and verify fasteners, backing and capacity for the intended load |\n| Cutting | Snips or chop saw; produces sharp edges | Familiar tools for every trade |\n| Typical landlord criteria | Commonly specified in office and retail | Often restricted or not permitted |\n\nThe [Canadian Sheet Steel Building Institute](https://cssbi.ca/assets/resources/Technical_Bulletins/CSSBI-TB-V7N3-05.pdf) distinguishes non-loadbearing partition studs from the building's structural load-carrying system, while noting that partition studs must still resist loads associated with their use. [BuildSteel's overview](https://buildsteel.org/why-steel/cold-formed-steel-101/mcclure-on-non-structural-metal-framing/) describes steel's dimensional stability with changes in moisture content. That benefit does not remove the need for suitable detailing or guarantee crack-free finishes.\n\n## Non-structural vs structural steel\n\nMost tenant improvement partitions are non-structural: they carry their own weight, the drywall and minor lateral loads, but not the floor above. Non-structural studs are made for that job; their member selection must match the required height, lateral load and finish limits. They're not meant for load-bearing walls. If a design calls for a wall to carry real load, or for heavy wall-hung equipment, that becomes an engineering question, and the stud selection and backing should come from the designer.\n\n## Fire separations and demising walls\n\nWhere the approved design requires a rated tenant or corridor separation, its fire-resistance rating depends on the approved assembly and its details: specific studs, spacing, gypsum board type and layers, fasteners, and sealing at the deck. Steel stud assemblies are the common route in commercial buildings because they're widely tested and they don't raise the combustibility question. Whatever framing you use, follow the approved assembly and compatible joint and penetration details. A substitution or field change needs the responsible designer's review; steel studs alone do not establish a fire-resistance rating.\n\n## Practical points for GCs and tenants\n\n- **Ask for the base building construction type** in the landlord's tenant criteria package before pricing.\n- **Plan backing early.** Steel needs blocking or backing plates for TVs, millwork, grab bars and shelving. Mark locations on drawings before the boarders arrive.\n- **Coordinate with electrical and data.** Steel studs come pre-punched for services; use grommets where required to protect cables.\n- **Watch the deflection head.** Confirm the specified movement allowance and head-of-wall detail. Where slab movement must be accommodated, install the approved slip or deflection detail without unintentionally locking it in place.\n- **Confirm the rated assemblies** for every demising wall and corridor wall on the permit drawings.\n\n## A word on residential vs commercial\n\nThis is a commercial interiors question. In houses, wood framing is standard and the trade-offs are different; our sister site [framers.io](https://framers.io/) covers steel versus wood for interior walls in homes.\n\n## Choose the assembly before comparing quotes\n\nFor office and retail build-outs in noncombustible buildings, steel studs are usually the straightforward choice because the code, the landlord and the fire-rated assemblies all point that way. Wood can still be appropriate in combustible buildings and in specific partitions the code permits, but treat it as a design decision to verify, not a cheaper substitute to assume.",
+      "faq": [
+        {
+          "a": "Sometimes. Buildings permitted to be of combustible construction can use wood framing. In noncombustible buildings, the code allows wood in some partitions only under specific conditions, so it needs to be confirmed by the designer.",
+          "q": "Can you use wood studs in a commercial building in BC?"
+        },
+        {
+          "a": "Landlord criteria may specify steel for compatibility with the building's construction type and partition systems. Steel is noncombustible, but both steel and wood partitions still need the appropriate design, assembly details and approvals.",
+          "q": "Why do landlords specify steel studs?"
+        },
+        {
+          "a": "Non-structural steel studs need planned backing or blocking for wall-mounted items. Mark locations on the drawings before drywall goes up.",
+          "q": "Are steel studs strong enough to hang TVs and cabinets?"
+        },
+        {
+          "a": "No. Non-structural studs are for partitions that carry their own weight and finishes. Load-bearing walls need structural members selected by a designer or engineer.",
+          "q": "Are non-structural steel studs load-bearing?"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/construction-industry/building-codes-and-standards/revisions-and-mo/bcbc2024-rev1-web-2024-07-04.pdf",
+          "title": "Province of British Columbia: BC Building Code 2024, noncombustible construction provisions"
+        },
+        {
+          "url": "https://vancouver.ca/your-government/vancouver-building-bylaw.aspx",
+          "title": "City of Vancouver: Building By-law and applicable editions"
+        },
+        {
+          "url": "https://cwc.ca/articles/wood-in-non-combustible-buildings/",
+          "title": "Canadian Wood Council: Wood in non-combustible buildings"
+        },
+        {
+          "url": "https://cssbi.ca/assets/resources/Technical_Bulletins/CSSBI-TB-V7N3-05.pdf",
+          "title": "CSSBI: Specification of non-loadbearing steel studs, explanatory technical bulletin"
+        },
+        {
+          "url": "https://buildsteel.org/why-steel/cold-formed-steel-101/mcclure-on-non-structural-metal-framing/",
+          "title": "BuildSteel: Non-structural metal framing overview"
+        }
+      ],
+      "image_url": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/steel-studs-vs-wood-commercial-interiors.png",
+      "image_alt": "Illustration of galvanized steel stud partitions and a partly boarded wall in an office tenant improvement",
+      "meta_description": "Why most BC commercial build-outs use steel studs, when wood is allowed, and how construction type and fire separations drive the choice.",
+      "published_at": "2026-11-27T14:00:00+00:00"
+    }
+  ],
+  "review": {
+    "date": "2026-11-27",
+    "changes": [
+      "Retained prepared topic, slug, image and publication date",
+      "Replaced historical2018 general reference with2024 provisions and Vancouver jurisdiction guidance",
+      "Qualified load support, steel selection and fire assembly claims",
+      "Preserved prior article URLs and source dates"
+    ]
+  },
+  "verification": "Production verification recorded separately after deployment"
+}
