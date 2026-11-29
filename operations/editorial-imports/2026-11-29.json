@@ -1,0 +1,92 @@
+{
+  "site": "steelstud.ca",
+  "source": "Supabase public.posts",
+  "sourceProject": "ppdnkogmsfwhhknayolb",
+  "posts": [
+    {
+      "id": "99a292f7-b39f-498f-b624-f6eb04b597bd",
+      "site": "steelstud.ca",
+      "topic": "steel stud framing",
+      "title": "How Ceiling Grids and Bulkheads Are Framed in Steel",
+      "slug": "how-ceiling-grids-and-bulkheads-are-framed-in-steel",
+      "meta_description": "How steel-framed drywall ceilings, T-bar grids and bulkheads go together in commercial fit-outs, and what BC seismic and anchor rules add.",
+      "excerpt": "Ceilings and bulkheads hang from the structure above, which makes hangers, anchors and seismic restraint as important as the framing itself.",
+      "body_md": "In commercial fit-outs, steel-framed ceilings and bulkheads hang from the structure above on wire or rigid hangers. Drywall ceilings are framed either with carrying channels and furring channels, or with a pre-engineered drywall suspension grid. Acoustic tile ceilings use a T-bar grid. Bulkheads (soffits) are boxes of steel stud and track, or grid components, hung from the deck and braced so they don't sway. In BC, the parts that most often trip up a project are not the framing itself but the anchors into concrete, seismic restraint, and coordination with ducts and sprinklers in the ceiling space.\n\n## The three ways ceilings get framed\n\n### 1. Carrying channel and furring channel\n\nThis is the traditional method for a hung drywall ceiling. Heavy cold-rolled carrying channels hang from the structure, and lighter furring channels are tied or clipped across them to take the board. CGC's construction handbook gives typical hanger spacing for this kind of suspended grillage: 8-gauge hanger wires at 1220 mm (48 in.) on centre along the carrying channels, and within 150 mm (6 in.) of the ends of each run. Those figures describe the handbook’s example assembly. Use the project’s specified system and the engineer’s detail for the actual hanger layout. The traditional method is flexible and familiar, but it is labour-heavy: lots of cutting, tying and spacing.\n\n### 2. Drywall suspension grid\n\nManufacturers now sell grid systems engineered specifically for drywall. USG says its drywall suspension system is designed to replace traditional framing such as steel studs or cold-rolled channel and drywall furring channel, and that it has more than 60 UL fire-resistive designs. Its wall-to-wall version is aimed at corridors and small rooms. CGC lists spans up to 8 feet for qualifying configurations. Confirm the listed system, loads, panels and support conditions before treating that as a permissible project span. That is useful in tight corridors where the plenum is packed with services.\n\n### 3. Acoustic T-bar grid\n\nFor lay-in tile, the grid is a suspended system of main runners and cross tees. Installation is covered by ASTM C636, and seismic design and installation by ASTM E580. Use the editions referenced in the project documents and applicable code.\n\n## How bulkheads are built\n\nA bulkhead (or soffit) drops part of the ceiling to hide ducts, beams or pipes, or to create a feature like a light cove. In steel it is typically:\n\n- **Top track** fastened to the structure or to the ceiling framing above\n- **Vertical studs or hangers** dropping to the bulkhead height\n- **Bottom framing** in track or studs, forming the box\n- **Diagonal braces or kickers** back to structure so the box can't swing\n\nArmstrong's published comparison of a traditional soffit lists exactly these parts: bottom track, stud drops at 8-foot spacing, kickers at 8-foot spacing and longitudinal studs. Armstrong also sells pre-bent grid components for soffits and says its drywall grid is up to three times faster to install than traditional stud-and-track framing. Treat that as a manufacturer claim to test on your own job, but it shows why many contractors now frame long, repetitive bulkheads with grid instead of studs.\n\n## The BC-specific parts: anchors and seismic restraint\n\nThe Lower Mainland is a high seismic zone. Ceilings, bulkheads and everything hung in the plenum need to stay put when the building moves.\n\n- **Seismic restraint.** The BC Building Code's structural provisions for non-structural components include suspended ceilings and light fixtures. Confirm the edition and referenced standards in the applicable code and project specifications.\n- **Anchors into concrete.** The City of Vancouver's Chief Building Official issued a bulletin on post-installed concrete anchors, noting that Vancouver is a high-risk seismic zone and taking the position that drop-in anchors are not to be permitted for suspended loads that could affect occupant safety.\n- **Professional responsibility.** The same bulletin reminds designers that registered professionals who sign off on structural capacity, including anchorage and seismic restraint for all disciplines, and contractors must make sure the right fasteners are used.\n\nIn practice: confirm what the structural and seismic drawings say about hangers and bracing before you order anchors, and don't substitute anchor types on site without the engineer of record agreeing.\n\n## Coordination is where schedules are won or lost\n\nBulkheads exist because services are in the way, so they are only as accurate as the coordination behind them. In one Armstrong case study, ductwork installed before the soffit build caused access problems in one building, and the contractor changed approach for the next. Before framing starts:\n\n- Walk the ceiling space with the mechanical, electrical and sprinkler trades\n- Confirm final duct and pipe elevations, not design-stage ones\n- Mark access panel locations for valves, dampers and junction boxes\n- Check that sprinkler heads, lights and diffusers line up with the ceiling layout\n\n## Quick reference\n\n| Element | Typical steel approach | Confirm before framing |\n|---|---|---|\n| Hung drywall ceiling | Carrying and furring channel, or drywall grid | Hanger spacing, fire rating, access panels |\n| Corridor ceiling | Wall-to-wall drywall grid | Span limit and board type for that system |\n| Acoustic ceiling | T-bar grid | Seismic bracing and perimeter details |\n| Bulkhead or soffit | Stud and track or grid soffit components | Bracing, service elevations, lighting |\n| Anchors to concrete | Approved post-installed anchors | Engineer's specification; no substitutions |\n\n## For tenants planning a build-out\n\nIf you are a tenant reviewing a fit-out quote, ask whether ceilings and bulkheads are priced with traditional channel or with a grid system, who is designing seismic restraint, and whether the price includes access panels. Those three answers explain a lot of the difference between bids. Our earlier posts on permits for tenant improvements in Vancouver and on planning a retail build-out schedule cover where ceiling work fits in the overall sequence.",
+      "faq": [
+        {
+          "a": "Channel framing uses carrying channels hung from the structure with furring channels attached to take the drywall. A drywall suspension grid is a pre-engineered system of main and cross tees designed to replace that framing and install faster.",
+          "q": "What is the difference between a drywall grid and channel framing?"
+        },
+        {
+          "a": "It depends on the system. CGC's handbook lists 8-gauge hangers at 1220 mm on centre along carrying channels for a suspended drywall grillage. Always follow the manufacturer and the design drawings for your project.",
+          "q": "How far apart are ceiling hanger wires?"
+        },
+        {
+          "a": "Yes, in most commercial buildings. The BC Building Code's provisions for non-structural components include suspended ceilings, and many owners specify ASTM E580 installation.",
+          "q": "Do suspended ceilings need seismic restraint in BC?"
+        },
+        {
+          "a": "Vancouver's Chief Building Official has taken the position that drop-in anchors are not permitted for suspended loads that could affect occupant safety. Use the anchors your engineer specifies.",
+          "q": "Can I use drop-in anchors to hang a ceiling in Vancouver?"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-ch02-framing-can-en.pdf",
+          "title": "CGC Gypsum Construction Handbook (Canada), Chapter 2: Framing"
+        },
+        {
+          "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/usg-drywall-suspension-system-flat-data-ac3117.pdf",
+          "title": "USG Drywall Suspension System - Flat Ceilings data sheet"
+        },
+        {
+          "url": "https://www.usg.com/content/usgcom/en_CA_east/products/ceilings/grids-trim/drywall-grid-systems/drywall-suspension-system-wall-to-wall.html",
+          "title": "CGC/USG Canada: Drywall Suspension System - Wall-to-Wall"
+        },
+        {
+          "url": "https://vancouver.ca/files/cov/2016-003-post-installed-concrete-anchors.pdf",
+          "title": "City of Vancouver CBO bulletin 2016-003: Post-installed concrete anchors"
+        },
+        {
+          "url": "https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/5737_Schedule-Savings_118w.pdf",
+          "title": "Armstrong Ceiling Solutions: Schedule savings - converted stud and track to drywall grid"
+        },
+        {
+          "url": "https://www.armstrongceilings.com/commercial/en-us/.findproductpage.html?lineId=59",
+          "title": "Armstrong Ceiling Solutions: FRAMEALL drywall grid"
+        },
+        {
+          "url": "https://codes-guides.nrc.ca/IA/05NBC/nbc05ei004971.html",
+          "title": "NRC Codes Canada: Intent - non-structural components including suspended ceilings"
+        }
+      ],
+      "image_url": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/how-ceiling-grids-and-bulkheads-are-framed-in-steel.png",
+      "image_alt": "Steel-framed drywall bulkhead hung from a concrete deck with ducts above, during an office tenant improvement",
+      "word_count": 948,
+      "status": "published",
+      "checks": {
+        "image": "missing",
+        "sourced": true,
+        "words_ok": true,
+        "not_stuffed": true,
+        "answer_first": true,
+        "unique_angle": true,
+        "no_placeholders": true,
+        "no_invented_details": true
+      },
+      "held_reason": null,
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "created_at": "2026-11-22T18:38:07.280691+00:00"
+    }
+  ],
+  "review": {
+    "date": "2026-11-27",
+    "changes": [
+      "Retained prepared topic, slug, image and publication date",
+      "Replaced historical2018 general reference with2024 provisions and Vancouver jurisdiction guidance",
+      "Qualified load support, steel selection and fire assembly claims",
+      "Preserved prior article URLs and source dates"
+    ]
+  },
+  "verification": "Production verification recorded separately after deployment"
+}
