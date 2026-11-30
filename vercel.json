@@ -1056,6 +1056,10 @@
   ],
   "rewrites": [
     {
+      "source": "/blog/head-of-wall-deflection-details-explained",
+      "destination": "/blog/head-of-wall-deflection-details-explained/index.html"
+    },
+    {
       "source": "/blog/how-ceiling-grids-and-bulkheads-are-framed-in-steel",
       "destination": "/blog/how-ceiling-grids-and-bulkheads-are-framed-in-steel/index.html"
     },

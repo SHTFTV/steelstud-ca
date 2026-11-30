@@ -1,0 +1,85 @@
+{
+  "site": "steelstud.ca",
+  "source": "Approved scheduled post queue",
+  "posts": [
+    {
+      "id": "1b2d6284-2e91-4747-baf5-c55191cbbda7",
+      "site": "steelstud.ca",
+      "topic": "steel stud framing",
+      "title": "Head-of-Wall Deflection Details Explained",
+      "slug": "head-of-wall-deflection-details-explained",
+      "meta_description": "Head-of-wall deflection details for steel stud partitions: slip track, slotted track, drift track, and fire-rated joints tested to UL 2079.",
+      "excerpt": "The top of a steel stud wall has to let the floor above move without crushing the wall. Here is how deflection details work and where fire rating comes in.",
+      "body_md": "Treat the dimensions below as examples for specific products and listings. The project engineer and the Canadian-listed joint detail determine the movement, fasteners, backing, firestop and limits for the actual wall. Do not substitute one detail for another.\n\nA head-of-wall deflection detail lets the floor or roof structure above a steel stud partition move up and down without pushing load into the studs or cracking the drywall. It is usually done with a deep-leg slip track, where the studs float inside the track, or a slotted deflection track, where screws ride in vertical slots. In seismic areas like the Lower Mainland, a drift track can also allow sideways movement. If the wall is fire-rated, the gap at the top must be closed with a listed head-of-wall joint system tested for both movement and fire.\n\n## Why the top of the wall needs room to move\n\nConcrete slabs and steel or wood floors deflect under live load. If a partition is screwed tight to the underside of a slab, the slab can bear down on the wall, buckling studs, cracking board and popping tape joints. ClarkDietrich describes the purpose of its deflection systems as allowing vertical live load movement of the primary structure without transferring axial loads to the wall studs.\n\nMovement can go both ways. An article in The Construction Specifier, written with ClarkDietrich, points out that in a multi-storey building, the downward movement of one level can cause the joint at the head of the wall above to open up, called extension, as well as close, called compression. It also defines the two numbers designers need: deflection distance, the maximum vertical movement expected from the structure, and standoff distance, the space between the wall framing and the structure.\n\n## The common details\n\n| Detail | How it works | Movement allowed (example product) | Notes |\n|---|---|---|---|\n| Deep-leg slip track | Studs sit loose inside a track with long legs; no screws to the track | Set by the gap, such as 1/2 in. with a 2 in. leg or 1 in. with a 3 in. leg | Needs a row of bracing within 12 in. of the track |\n| Slotted deflection track | Studs screwed through vertical slots in the track legs | 1-1/2 in. total (plus or minus 3/4 in.) for a 2-1/2 in. leg | Positive attachment, no extra top bracing |\n| Slotted drift track | Vertical slots in the legs plus horizontal slots in the web | Adds up to 4 in. of horizontal drift (plus or minus 2 in.) | For seismic designs |\n| Deflection clips | Clips with slots connect studs to the top track | Per the clip's listing | Often used in fire-rated assemblies |\n\n### Deep-leg slip track\n\nClarkDietrich's deep-leg deflection track data sheet explains that the studs are not fastened to the track, so lateral bracing is required within 12 inches of the track to stop the studs rotating. The track also has to be designed for the stud end reactions and the specific gap needed for deflection.\n\n### Slotted deflection track\n\nOn ClarkDietrich's MaxTrak, screws pass through slots 0.22 inch wide spaced every inch, and the system provides positive attachment while eliminating the need for lateral bracing near the top of the stud. The 2-1/2 inch leg version allows 1-1/2 inches of total vertical movement; a 3 inch leg version allows 2 inches. A guideline at the centre of the slots helps installers place screws mid-slot so the wall can move both ways.\n\n### Drift track for seismic movement\n\nClarkDietrich's MaxTrak 2D adds horizontal slots in the web, allowing up to 4 inches of horizontal drift on top of the vertical deflection, for projects where seismic design is required. In Vancouver and the rest of the Lower Mainland, the structural engineer's drift requirements should drive whether this is needed.\n\n## Fire-rated walls: the joint is part of the rating\n\nA deflection gap at the top of a rated wall is an opening in a fire separation. It has to be closed with a head-of-wall joint system tested for the movement it will see. These systems are tested to UL 2079 in the US and CAN/ULC-S115 in Canada.\n\nHere is what the listings tell you:\n\n- **The joint rating matches the wall.** 3M's published listing for UL System HW-D-0021 states that the hourly ratings of the joint system equal the hourly fire rating of the wall.\n- **Gap size is capped.** The same listing limits the separation between floor and top of wall to 1 inch, with 19% compression or extension. Another listing, HW-D-0265, covers a 2 inch nominal joint with 25% movement.\n- **Movement is tested before fire.** In UL 2079 testing, the joint is cycled through its intended movement range before the fire endurance test, as described in patent literature on these systems.\n- **Components must be certified.** Listings mark products that must carry the UL or cUL certification mark in jurisdictions such as Canada.\n\nListings also spell out how the wall is built, including stud spacing and fastening. One listed system, for example, specifies where the top row of board screws sits relative to the clip slot. Follow the listing exactly; substitutions can void the rating.\n\n## Coordination checklist for GCs and tenants\n\n- Deflection distance confirmed by the structural engineer\n- Drift requirements confirmed for seismic design\n- Track or clip type chosen to suit both numbers\n- Fire rating of each wall marked on drawings\n- Listed top-of-wall joint system selected for every rated wall\n- Gap at installation within the listing's limits\n- Firestop installer qualified for the specified system\n- Inspection of the joints at the top of rated walls before ceilings close in\n\n## A note on tenant improvements\n\nOn tenant fit-outs, demising walls between suites and corridor walls are often fire-rated and run to the slab above. Our posts on demising walls between commercial tenants and on steel stud gauges cover what goes into those walls; the deflection detail is how they meet the structure without cracking.",
+      "faq": [
+        {
+          "a": "It is the connection at the top of a steel stud wall that lets the structure above move vertically without loading the studs or cracking the drywall, usually with a slip track, slotted track or deflection clips.",
+          "q": "What is a head-of-wall deflection detail?"
+        },
+        {
+          "a": "Yes. ClarkDietrich's deep-leg track data says studs float in the track, so a row of lateral bracing is needed within 12 inches of the track. Slotted tracks with screws in the slots do not need that extra top bracing.",
+          "q": "Do slip tracks need bracing?"
+        },
+        {
+          "a": "With a listed head-of-wall joint system tested to UL 2079 or CAN/ULC-S115 for the movement it will see. The joint's rating matches the wall's rating, and the listing limits the gap size.",
+          "q": "How is a fire-rated deflection gap closed?"
+        },
+        {
+          "a": "It depends on the structural engineer's drift requirements. Drift tracks such as MaxTrak 2D allow horizontal movement for seismic designs.",
+          "q": "Do I need a drift track in Vancouver?"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.itools.clarkdietrich.com/submittalpro/dyn_pdf/%7b%22pdf_type%22:%22individual_product%22,%22project_product_code%22:%22product%7cdeflection_track_structural~product_code%7cDT-STR%22%7d/CD_DT-STR.pdf",
+          "title": "ClarkDietrich: Deep leg deflection track (slip track) - structural data sheet"
+        },
+        {
+          "url": "https://www.buildsite.com/pdf/clarkdietrich/MaxTrak-SLT-Structural-Submittal-Sheet-2975153.pdf",
+          "title": "ClarkDietrich: MaxTrak slotted deflection track (SLT) submittal"
+        },
+        {
+          "url": "https://www.itools.clarkdietrich.com/submittalpro/dyn_pdf/%7b%22pdf_type%22:%22individual_product%22,%22project_product_code%22:%22product%7cdeflection_track_structural~product_code%7cMaxTrak-3inLeg-STR%22%7d/CD_MaxTrak-3inLeg-STR.pdf",
+          "title": "ClarkDietrich: MaxTrak 3 in leg structural data sheet"
+        },
+        {
+          "url": "https://www.itools.clarkdietrich.com/submittalpro/dyn_pdf/%7b%22pdf_type%22:%22individual_product%22,%22project_product_code%22:%22product%7cdeflection_track_nonstructural~product_code%7cMaxTrak2D-DW%22%7d/CD_MaxTrak2D-DW.pdf",
+          "title": "ClarkDietrich: MaxTrak 2D drywall data sheet"
+        },
+        {
+          "url": "https://www.constructionspecifier.com/specifying-the-right-framing-connectors-for-deflection/",
+          "title": "The Construction Specifier: Specifying the right framing connectors for deflection"
+        },
+        {
+          "url": "https://multimedia.3m.com/mws/media/197735O/ul-system-hw-d-0021.pdf",
+          "title": "3M: UL System HW-D-0021 head-of-wall"
+        },
+        {
+          "url": "https://multimedia.3m.com/mws/media/225587O/ul-system-hw-d-0265.pdf",
+          "title": "3M: UL System HW-D-0265 head-of-wall"
+        },
+        {
+          "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9995036",
+          "title": "US Patent 9995036: Expansion joint seal system (UL 2079 test description)"
+        }
+      ],
+      "image_url": "https://ppdnkogmsfwhhknayolb.supabase.co/storage/v1/object/public/post-images/steelstud.ca/head-of-wall-deflection-details-explained.png",
+      "image_alt": "Top of a steel stud partition meeting a concrete slab, showing a slotted deflection track and a fire-rated head-of-wall joint",
+      "word_count": 963,
+      "status": "published",
+      "checks": {
+        "image": "missing",
+        "sourced": true,
+        "words_ok": true,
+        "not_stuffed": true,
+        "answer_first": true,
+        "unique_angle": true,
+        "no_placeholders": true,
+        "no_invented_details": true
+      },
+      "held_reason": null,
+      "published_at": "2026-11-30T14:00:00+00:00",
+      "created_at": "2026-11-22T18:47:22.500884+00:00"
+    }
+  ]
+}
