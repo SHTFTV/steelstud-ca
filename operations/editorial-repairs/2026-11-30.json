@@ -1,0 +1,26 @@
+{
+  "site": "steelstud.ca",
+  "slug": "head-of-wall-deflection-details-explained",
+  "publicationDatePreserved": "2026-11-30T14:00:00+00:00",
+  "modifiedAt": "2026-11-30T20:06:51.858373+00:00",
+  "bodyWordCountStrict": 2089,
+  "media": {
+    "type": "Original AI-generated editorial illustration",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "outputDimensions": [
+      1600,
+      900
+    ],
+    "sourceSha256": "c6920dfc82d8ccde7e078012bfc4b2708c5bb950fb4b1d3d27c2b793c139d8c8",
+    "outputSha256": "1c37852449f3e6b22bc5352b27c976fa55d9fadc3bf7f22c001e45d0d499924a",
+    "brand": "SteelStud.ca baked own wordmark",
+    "caption": "Original SteelStud.ca AI-generated editorial illustration of loose steel framing material samples. Not an installed assembly, exact manufacturer product or approved joint detail.",
+    "changes": "Downsampled to1600x900, no upscaling",
+    "webEncoding": "Progressive optimizedJPEG,quality86,1600x900,no upscaling"
+  },
+  "browserStatus": "Production desktop/phone pending root QA",
+  "scope": "Manual repair of existing article; no publisher or schedule changes"
+}
