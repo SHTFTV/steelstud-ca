@@ -1056,6 +1056,10 @@
   ],
   "rewrites": [
     {
+      "source": "/blog/mark-a-steel-stud-wall-before-boarding",
+      "destination": "/blog/mark-a-steel-stud-wall-before-boarding/index.html"
+    },
+    {
       "source": "/blog/head-of-wall-deflection-details-explained",
       "destination": "/blog/head-of-wall-deflection-details-explained/index.html"
     },
